@@ -79,9 +79,9 @@ class Me:
     def __init__(self):
         # Fetch API keys or configuration from the environment
         #openai_api_key = os.getenv("OPENAI_API_KEY")
-        groq_api_key = os.getenv("GROQ_API_KEY")
+        #groq_api_key = os.getenv("GROQ_API_KEY")
         #self.openai = OpenAI(api_key=openai_api_key)
-        self.client = Groq(api_key=groq_api_key)
+        self.client = Groq(api_key="REMOVED_SECRET")
         self.name = "Vineet"
         reader = PdfReader("me/linkedin.pdf")
 
