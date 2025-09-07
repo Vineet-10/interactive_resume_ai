@@ -1,0 +1,7 @@
+requests
+python-dotenv
+gradio
+PyPDF2
+openai
+openai-agents
+groq
