@@ -77,8 +77,11 @@ tools = [{"type": "function", "function": record_user_details_json},
 class Me:
 
     def __init__(self):
-        #self.openai = OpenAI()
-        self.client = Groq()
+        # Fetch API keys or configuration from the environment
+        #openai_api_key = os.getenv("OPENAI_API_KEY")
+        groq_api_key = os.getenv("GROQ_API_KEY")
+        #self.openai = OpenAI(api_key=openai_api_key)
+        self.client = Groq(api_key=groq_api_key)
         self.name = "Vineet"
         reader = PdfReader("me/linkedin.pdf")
 
@@ -124,7 +127,7 @@ If the user is engaging in discussion, try to steer them towards getting in touc
         messages = [{"role": "system", "content": self.system_prompt()}] + history + [{"role": "user", "content": message}]
         done = False
         while not done:
-            # response = self.openai.chat.completions.create(model="gpt-4o-mini", messages=messages, tools=tools)
+            #response = self.openai.chat.completions.create(model="gpt-4o-mini", messages=messages, tools=tools)
             response = self.client.chat.completions.create(
                 model="llama-3.3-70b-versatile",
                 messages=messages,
