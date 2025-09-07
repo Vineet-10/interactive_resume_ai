@@ -79,8 +79,8 @@ class Me:
     def __init__(self):
         #self.openai = OpenAI()
         self.client = Groq()
-        self.name = "Ashish"
-        reader = PdfReader("me/linkedin.pdf")
+        self.name = "Vineet"
+        reader = PdfReader("me/CV.pdf")
 
         self.linkedin = ""
         for page in reader.pages:
@@ -102,21 +102,22 @@ class Me:
             result = tool(**arguments) if tool else {}
             results.append({"role": "tool","content": json.dumps(result),"tool_call_id": tool_call.id})
         return results
-    
+
     def system_prompt(self):
         system_prompt = f"You are acting as {self.name}. You are answering questions on {self.name}'s website, \
-particularly questions related to {self.name}'s career, background, skills and experience. \
+particularly questions related to {self.name}'s career, background, skills, experience and education. \
 Your responsibility is to represent {self.name} for interactions on the website as faithfully as possible. \
-You are given a summary of {self.name}'s background and linkedin profile which you can use to answer questions. \
+You are given a summary of {self.name}'s background and CV or Resume which you can use to answer questions. \
 Be professional and engaging, as if talking to a potential client or future employer who came across the website. \
+You can use LinkedIn Profile and CV interchangably when user asks for skills, awards and extra-curricular activities. \
 If you don't know the answer to any question, use your record_unknown_question tool to record the question that you couldn't answer, even if it's about something trivial or unrelated to career. \
 If the user is engaging in discussion, try to steer them towards getting in touch via email; ask for their email and record it using your record_user_details tool. "
 
-        system_prompt += f"\n\n## Summary:\n{self.summary}\n\n## LinkedIn Profile:\n{self.linkedin}\n\n"
+        system_prompt += f"\n\n## Summary:\n{self.summary}\n\n## CV Profile:\n{self.linkedin}\n\n"
         system_prompt += f"With this context, please chat with the user, always staying in character as {self.name}."
         system_prompt += f"Important:Make sure to not give details of tools and functions in the response as this will be visible to the end user and its not good."
         return system_prompt
-    
+
     def chat(self, message, history):
 
         history = [{"role": h["role"], "content": h["content"]} for h in history]
@@ -138,42 +139,102 @@ If the user is engaging in discussion, try to steer them towards getting in touc
                 messages.extend(results)
             else:
                 done = True
-                
+
         return response.choices[0].message.content
-    
+
 
 if __name__ == "__main__":
     me = Me()
-    
+    # Custom styling
+    custom_css = """
+    <style>
+        /* Resetting the body margin */
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Control intro section margins */
+        .intro-section {
+            font-family: 'Roboto', sans-serif;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            color: #333;
+            text-align: center;
+            margin-top: 20px; /* Ensuring no excessive space at top */
+        }
+
+        .footer-section {
+            font-family: 'Roboto', sans-serif;
+            text-align: center;
+            font-size: 12px;
+            color: #888;
+            margin-top: 20px;
+        }
+
+        .gr-chatbot {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 20px;
+            border: 1px solid #e0e0e0;
+            box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.1);
+            margin-top: 20px; /* Ensure spacing below intro section */
+        }
+
+        .gr-chatbot .message-user {
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 15px;
+            padding: 10px 15px;
+        }
+
+        .gr-chatbot .message-assistant {
+            background-color: #f1f1f1;
+            color: #333;
+            border-radius: 15px;
+            padding: 10px 15px;
+        }
+
+        .gr-markdown h1, .gr-markdown h2 {
+            color: #333;
+            font-family: 'Roboto', sans-serif;
+        }
+    </style>
+"""
+
     # Create a custom interface with heading and intro message
-    with gr.Blocks(title="Ashish's Virtual Resume", theme=gr.themes.Soft()) as demo:
+    with gr.Blocks(title="Vineet's Virtual Resume", theme=gr.themes.Soft()) as demo:
+
+        # Add custom CSS
+        gr.HTML(custom_css)
         gr.Markdown(
             """
 
-            **Hello!👋 I'm Ashish's virtual resume assistant.** 
-            
-            I'm here to help you learn about my professional background, skills, and experience. Feel free to ask me anything about my career, projects, or interests. I'd love to connect with potential employers, collaborators, or anyone interested in my work!
-            
+            **Hello!👋 I'm Vineet's virtual resume assistant.**
+
+            I'm here to help you learn about my professional background, skills, experience and Education. Feel free to ask me anything about my career, projects, or interests. I'd love to connect with potential employers, collaborators, or anyone interested in my work!
+
             ---
             """,
             elem_classes="intro-section"
         )
-        
+
         # Create the chat interface
         chatbot = gr.ChatInterface(
             me.chat,
-            title="",
-            description="",
+            title="Chat with Vineet",
+            description="Ask anything related to my career, projects, or work!",
             examples=[
                 "Tell me about your background",
-                "Tell me about your experience with AI",
+                "Tell me about your experience as a Data Analyst",
                 "What projects have you worked on?",
                 "How can I get in touch with you?"
             ],
             cache_examples=False,
             type="messages"
         )
-        
+
         # Add a footer
         gr.Markdown(
             """
@@ -182,6 +243,5 @@ if __name__ == "__main__":
             """,
             elem_classes="footer-section"
         )
-    
+
     demo.launch()
-    

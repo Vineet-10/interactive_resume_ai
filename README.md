@@ -1,11 +1,11 @@
 # Interactive Resume (AI-powered)
 
 ## Overview
-This project is an AI-powered interactive resume web app. It allows users to chat with a virtual assistant representing your professional background, skills, and experience. The assistant answers questions based on your linkedin profile and summary, and can record user interest or unanswered questions using Pushover notifications.
+This project is an AI-powered interactive resume web app. It allows users to chat with a virtual assistant representing your professional background, skills, and experience. The assistant answers questions based on your CV and summary, and can record user interest or unanswered questions using Pushover notifications.
 
 ## Features
 - **AI Chatbot**: Users interact with a chatbot that answers questions about your career, skills, and experience.
-- **Linkedin Profile & Summary Integration**: The assistant uses your linkedin profile (`linkedin.pdf`) and summary (`summary.txt`) for context.
+- **Linkedin Profile & Summary Integration**: The assistant uses your CV profile (`CV.pdf`) and summary (`summary.txt`) for context.
 - **Pushover Notifications**: Records user interest (email/name/notes) and logs unknown questions via Pushover API.
 - **Gradio Web Interface**: Clean, interactive UI for chatting with the assistant.
 
@@ -30,7 +30,7 @@ uv pip install -r requirements.txt
 ### 4. API Keys & Environment Variables
 Create a `.env` file in the project root with the following keys:
 ```
-OPENAI_API_KEY=your_openai_key 
+OPENAI_API_KEY=your_openai_key
 GROQ_API_KEY=your_groq_key
 PUSHOVER_TOKEN=your_pushover_app_token
 PUSHOVER_USER=your_pushover_user_key

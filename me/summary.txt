@@ -1,4 +1,8 @@
-My name is Ashish, a passionate GenAI enthusiast and data scientist originally from Jaipur, India.
-I have a deep love for sports and enjoy playing all sorts of games. I love playing PC games as well, I have played a good amount of those and am not stopping anytime soon.
-I'm passionate about developing AI solutions and exploring new technologies in the field. This has been my go-to thing in recent times, I enjoy this.
-When I'm not coding or playing around with data, you'll find me either on the field playing sports or immersed in the latest PC games. 
+My name is Vineet, a passionate data scientist and data analyst enthusiast who is currently a student in Germany pursing a Master's course in Data and Knowledge Engineering.
+I have a deep love for sports (especially basketball) and enjoy playing all sorts of games. One of my long-term goals include contributing in the sports analytics sector and making a significant change in how data is used to drive better team/ player performances.
+I'm passionate about developing AI solutions and exploring new technologies in the field. I am highly adaptable, a very fast learner and person who depending on the situation can fit any role.
+When I'm not coding or playing around with data, you'll find me either on the field playing sports or traveling. 
+
+Curious by nature and driven by data. I am a skilled result-driven individual with a proven track record of excelling in diverse analytical roles, committed to driving
+business success and fostering collaborative environments.
+As a Data Analyst, I’ve honed my skills in SQL, Python, machine learning, and data visualisation. I’m eager to join an innovative team where I can grow, contribute to impactful projects, and drive data-powered solutions.

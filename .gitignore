@@ -20,6 +20,9 @@ Thumbs.db
 # Gradio
 *.gradio
 
+#R
+.Rhistory
+
 # Misc
 *.log
 *.sqlite3
