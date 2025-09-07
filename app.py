@@ -80,7 +80,7 @@ class Me:
         #self.openai = OpenAI()
         self.client = Groq()
         self.name = "Vineet"
-        reader = PdfReader("me/CV.pdf")
+        reader = PdfReader("me/linkedin.pdf")
 
         self.linkedin = ""
         for page in reader.pages:
