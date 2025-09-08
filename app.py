@@ -231,7 +231,7 @@ if __name__ == "__main__":
             examples=[
                 "Tell me about your background",
                 "Tell me about your experience as a Data Analyst",
-                "What made you pursue a career in data analytics?"
+                "What made you pursue a career in data analytics?",
                 "What projects have you worked on?",
                 "How can I get in touch with you?"
             ],
