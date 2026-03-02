@@ -1,8 +1,15 @@
-My name is Vineet, a passionate data scientist and data analyst enthusiast who is currently a student in Germany pursing a Master's course in Data and Knowledge Engineering.
-I have a deep love for sports (especially basketball) and enjoy playing all sorts of games. One of my long-term goals include contributing in the sports analytics sector and making a significant change in how data is used to drive better team/ player performances.
-I'm passionate about developing AI solutions and exploring new technologies in the field. I am highly adaptable, a very fast learner and person who depending on the situation can fit any role.
-When I'm not coding or playing around with data, you'll find me either on the field playing sports or traveling. 
+My name is Vineet Kumar Agarwal. I am a Data Professional with 3+ years of industry experience across data analytics, data engineering, machine learning, and AI/LLM development. I am currently based in Magdeburg, Germany, and am actively open to Data Analyst, Data Scientist, and AI Engineer roles. I hold a German Student Visa which allows me to work 20 hours per week during the semester and full-time during semester breaks.
 
-Curious by nature and driven by data. I am a skilled result-driven individual with a proven track record of excelling in diverse analytical roles, committed to driving
-business success and fostering collaborative environments.
-As a Data Analyst, I’ve honed my skills in SQL, Python, machine learning, and data visualisation. I’m eager to join an innovative team where I can grow, contribute to impactful projects, and drive data-powered solutions.
+I am currently pursuing a Master's degree in Data and Knowledge Engineering at Otto-von-Guericke University, Magdeburg, where I am ranked in the Top 5% of my cohort. I completed my Bachelor of Technology in Computer Science and Engineering at BML Munjal University, India. During my undergraduate studies I was awarded the prestigious BML Munjal University Academic Scholarship covering 50% of my tuition fees.
+
+Professionally, I have worked across multiple industries including Fortune 500 enterprise data engineering, financial technology (fintech), energy/utilities, and academic research. I have a strong track record of delivering measurable outcomes: reducing manual analyst effort by 40%, improving BI infrastructure migration timelines by 50%, maintaining greater than 95% data quality accuracy across production data, and boosting energy consumer awareness by 10%.
+
+My core technical strengths are Python, SQL, and machine learning. I am particularly passionate about AI and LLM applications — I have hands-on experience building RAG (Retrieval-Augmented Generation) pipelines, working with AI agents and tool-calling architectures, prompt engineering, and deploying LLM-powered applications using the Groq API and OpenAI API. I also have deep expertise in data engineering with Snowflake and dbt, business intelligence with Power BI, Tableau, and Metabase, and data visualisation with Streamlit and Plotly.
+
+I currently serve as a Research Assistant at Otto-von-Guericke University, where I lead tutorial sessions for the "Data Mining 1" and "Machine Learning" master's-level courses, covering Neural Networks, Classification, and Clustering with practical Python implementations.
+
+Outside of work I am a passionate sportsman. I am a Two-Time Basketball State Champion for the state of Sikkim, India, and was named Finals MVP. I also represented Sikkim at the 2022 Northeast Olympics. I enjoy travelling, exploring new technologies, and contributing to my local community through volunteering with Magdeburg Indians e.V. and the Rhine-Ruhr 2025 FISU World University Games.
+
+I am curious by nature, highly adaptable, a very fast learner, and someone who thrives in collaborative, fast-paced environments. My long-term professional goal is to contribute meaningfully to the sports analytics sector, using data and AI to drive improvements in team and player performance. I am equally excited about broader AI engineering and data science challenges across industries. Also, I want to further improve my German Language to C1 proficiency. Currently at B1 and working towards C1.
+
+My contact email is vineet.agarw0l@gmail.com and my phone is +4915560117921. I am willing to relocate within Germany or Europe.

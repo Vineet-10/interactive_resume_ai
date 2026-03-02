@@ -1,0 +1,85 @@
+Project: AI Career Agent — RAG-Based Interactive Professional Assistant
+Technologies: Python, Groq API, LLaMA 3.3 70B, FAISS, sentence-transformers (all-MiniLM-L6-v2), Gradio, pypdf, NumPy
+Status: Live — deployed on Hugging Face Spaces
+
+Description:
+Built a full-stack AI-powered career assistant that acts as an interactive, conversational version of my professional resume. The system allows recruiters, collaborators, and potential employers to have a natural language conversation with an AI agent that represents my background accurately and engagingly.
+
+Architecture & Technical Implementation:
+The core of the system is a true RAG (Retrieval-Augmented Generation) pipeline. My professional documents — LinkedIn profile, CV, and project descriptions — are chunked into 120-word overlapping windows using a custom word-based chunker with a 20-word overlap to preserve semantic continuity across boundaries. Each chunk is embedded into a 384-dimensional vector using the sentence-transformers all-MiniLM-L6-v2 model and stored in a FAISS IndexFlatIP (cosine similarity index). At query time, the user's question is embedded and the top-4 most semantically relevant chunks are retrieved using cosine similarity with a threshold filter of 0.25. Only these retrieved chunks are injected into the system prompt — meaning the LLM never receives the full document, only what is contextually relevant to the question asked.
+
+The agent uses Groq's API with LLaMA 3.3 70B for ultra-fast inference (typically under 1 second first-token latency). The LLM operates in an agentic tool-calling loop with two tools: one for recording interested visitors' contact details (email, name, context), and one for logging questions the agent could not answer — enabling continuous profile improvement. The tool loop includes a max-iterations guard to prevent runaway API consumption.
+
+A rolling memory manager handles long conversations: after 8 turns, older history is compressed into a 200-token summary using a separate LLM call, keeping the context window bounded regardless of conversation length.
+
+The Gradio UI features two tabs: a streaming chat interface where responses are yielded word-by-word for immediate perceived responsiveness, and a Job Description Match Analyser where recruiters can paste any job description and receive a structured fit analysis — including a match score, skill alignments, gaps, standout factors, suggested interview questions, and a hiring recommendation.
+
+Notifications of new visitor contacts are dispatched through a 4-tier fallback chain: Discord Webhook, ntfy.sh push notifications, Pushover, and a local file log — ensuring zero data loss even when external services are unavailable.
+
+The entire system is covered by a 54-test stress test suite (unittest + mocks) covering all failure modes including malformed API responses, empty inputs, network failures, and infinite loop prevention.
+
+Key Achievements:
+- Converted a static resume into a live, interactive AI product deployed on Hugging Face Spaces
+- Implemented production-grade RAG with semantic chunking, FAISS indexing, and cosine similarity retrieval
+- Built an agentic LLM loop with tool-calling, guardrails, and rolling memory management
+- Achieved streaming responses with first-token latency under 200ms using Groq's inference infrastructure
+- 54/54 stress tests passing across all system components
+
+---
+
+Project: Weather Aware Ship Trajectory Prediction & Simulation
+Technologies: Python, LSTM, Transformers, Streamlit, Plotly, AIS datasets, weather APIs
+Status: Completed (Academic / Research Project)
+
+Description:
+Built a ship trajectory forecasting system combining physics-based modelling with deep learning. The project used historical AIS (Automatic Identification System) data alongside real weather datasets to train both physics-informed and deep learning models for predicting future vessel positions.
+
+Technical Implementation:
+Trained Physics-based plus LSTM and Transformer-based sequence models in Python using PyTorch to learn complex temporal dependencies in maritime movement data. Performed extensive Exploratory Data Analysis (EDA) including trajectory clustering, anomaly detection in AIS signals, and weather feature correlation analysis. Built an interactive frontend using Streamlit and Plotly that visualises predicted ship trajectories on an interactive map, allowing users to explore model outputs, compare physics-based vs. deep-learning predictions, and simulate weather scenario impacts.
+
+Key Achievements:
+- Successfully fused heterogeneous data sources (AIS signals + weather variables) into a unified modelling pipeline
+- Demonstrated Realism through Physics-based Model when affected by weather conditions in the Rheinhafen and Cuxhaven Regions, Germany.
+- Delivered an interactive visualisation tool that makes complex trajectory prediction outputs accessible to non-technical stakeholders
+
+---
+
+Project: GastroTrust — Restaurant Review Authentication Platform
+Technologies: Python, DistilBERT, NLP, Sentiment Analysis, Human-Centered AI
+Status: Completed (Academic Project)
+
+Description:
+Built a scalable AI platform to detect and authenticate the legitimacy of restaurant reviews, addressing the widespread problem of fake and manipulated reviews on consumer platforms. The project applied Human-Centered AI (HCAI) principles to ensure the system's decisions are transparent and explainable to end users.
+
+Technical Implementation:
+Developed a Python backend that processes raw review text through a multi-model classification pipeline. Fine-tuned DistilBERT for sentiment analysis and authenticity classification, and trained ensemble models (Random Forest, Gradient Boosting) with extensive hyperparameter tuning using cross-validation. The system performs real-time data processing and returns confidence scores alongside classification decisions to maintain transparency. Applied HCAI design principles throughout: making model uncertainty visible, providing reasoning for flagged reviews, and designing the interface for non-technical restaurant platform users.
+
+Key Achievements:
+- Combined transformer-based NLP (DistilBERT) with classical ensemble methods in a single production pipeline
+- Applied HCAI principles to make AI decisions interpretable — a key consideration for consumer-facing AI systems
+- Optimised model performance through systematic hyperparameter tuning achieving strong F1 scores across authenticity classes
+
+---
+
+Project: Green Score Dashboard — Tata Power (Smart Energy Water)
+Technologies: Power BI, Python, Azure, time-series analysis, IoT sensor data
+Status: Deployed in Production
+
+Description:
+Designed and deployed the Tata Power "Green Score Dashboard" in Power BI as part of my role at Smart Energy Water. The dashboard visualised consumer energy consumption patterns, sustainability scores, and benchmarking data to raise awareness of energy usage among Tata Power's residential customers.
+
+Also built a Python-based time-series analytics dashboard for near real-time monitoring of IoT water infrastructure sensor data. The system performed statistical analysis on sensor readings to detect anomalies indicative of early water leaks, significantly improving detection time for utility maintenance teams. Both dashboards were embedded into client web applications via Azure for accessibility by non-technical end users.
+
+Key Achievements:
+- Sustained 100% data reliability on a live production dashboard used by Tata Power
+- Improved consumer energy awareness by 10% through data storytelling and accessible visualisation design
+- Reduced early water leak detection time significantly through real-time sensor anomaly monitoring
+
+---
+
+Project: Traffic Activity Visualisation Dashboard (Capstone — Sabudh Foundation)
+Technologies: Python, D3.js, Machine Learning (supervised and unsupervised)
+Status: Completed (Internship Capstone)
+
+Description:
+Built an interactive data visualisation dashboard as a capstone project during my Data Science internship at Sabudh Foundation. The dashboard visualised real-world traffic activity patterns using Python for data processing and ML feature engineering, and D3.js for the interactive frontend. Applied both supervised and unsupervised ML techniques to identify traffic flow patterns and anomalies, presenting results in an accessible visual format.

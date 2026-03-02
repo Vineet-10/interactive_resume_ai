@@ -1,0 +1,54 @@
+PROGRAMMING LANGUAGES
+Python: Advanced proficiency, 4+ years. Used for data pipelines, machine learning model training, LLM applications, API integrations, automation scripts, and data visualisation. Key libraries: Pandas, NumPy, Scikit-learn, PyTorch, Matplotlib, Seaborn, Plotly, Streamlit.
+SQL: Advanced proficiency, 4+ years. Complex query writing, window functions, CTEs, query optimisation, data modelling. Databases: Microsoft SQL Server, PostgreSQL, SQLite, Snowflake.
+R: Working knowledge for statistical analysis.
+Java: Academic and foundational knowledge.
+
+MACHINE LEARNING & AI
+Large Language Models (LLMs): Hands-on experience building LLM-powered applications using Groq API (LLaMA 3.3 70B) and OpenAI API. Experience with prompt engineering, system prompt design, and structured output generation.
+RAG (Retrieval-Augmented Generation): End-to-end RAG pipeline implementation including document chunking, embedding generation, FAISS vector indexing, cosine similarity retrieval, and context injection. Practical production deployment experience.
+AI Agents & Tool Calling: Built agentic LLM systems with tool-calling loops, max-iteration guards, and dynamic function dispatch using the OpenAI-compatible function-calling format.
+NLP: Sentiment analysis, text classification, named entity recognition. Experience with transformer models (DistilBERT, fine-tuning) and classical NLP preprocessing.
+Predictive Modelling: Regression (Linear, Logistic, Ridge, Lasso), Classification (Random Forest, Gradient Boosting, SVM, Decision Trees), Clustering (K-Means, DBSCAN), time-series forecasting (LSTM, Transformer).
+Deep Learning: PyTorch framework. Experience with Neural Networks, CNNs, LSTMs, Transformers, sequence modelling. Certified in Deep Learning with PyTorch and Deep Learning for Images with PyTorch (DataCamp).
+Vector Databases & Embeddings: FAISS (IndexFlatIP, cosine similarity, L2 normalisation). sentence-transformers library (all-MiniLM-L6-v2 and related models).
+Hyperparameter Tuning: Grid search, random search, cross-validation for optimising ML model performance.
+
+DATA ENGINEERING & CLOUD
+Snowflake: Engineered large-scale data models processing millions of SAP marketing records for a Fortune 500 client. Query optimisation, schema design, performance tuning.
+dbt (Data Build Tool): Designed and maintained dbt transformation pipelines and Data Vault models. Applied dbt best practices for modular, testable transformations.
+ETL/ELT Pipelines: Designed and built automated ETL/ELT pipelines integrating multiple data sources (Azure Blob Storage, APIs, databases) with Snowflake. Enforced GDPR/privacy compliance in pipeline design.
+AWS Cloud: Working knowledge of AWS cloud infrastructure.
+Azure: Embedded Power BI dashboards into client web applications via Azure. Azure Blob Storage integration experience.
+Git: Version control, branching strategies, collaborative development workflows.
+Data Governance: Established data governance frameworks ensuring data quality, lineage, and compliance standards in enterprise environments.
+
+BUSINESS INTELLIGENCE & DATA VISUALISATION
+Power BI: Advanced — designed and deployed production dashboards including the Tata Power Green Score Dashboard. Embedded dashboards into external web applications via Azure.
+Tableau: Intermediate to advanced data visualisation for analytical reporting.
+Metabase: Led end-to-end migration of legacy BI infrastructure to Metabase. Delivered 30+ dashboards adopted by C-suite for strategic decisions.
+Streamlit: Built interactive Python-based web dashboards for data exploration and model output visualisation.
+Plotly & Matplotlib/Seaborn: Advanced interactive and static data visualisation.
+Advanced Excel: Pivot tables, complex formulas, data analysis.
+
+PROFESSIONAL SKILLS
+Stakeholder Management: Delivered insights and dashboards directly to C-suite executives and cross-functional teams across multiple organisations.
+Data Storytelling: Translating complex analytical findings into clear, actionable narratives for non-technical audiences.
+Agile / Jira: Experienced in agile development workflows and project tracking.
+Analytical Problem Solving: Strong record of decomposing ambiguous business problems into data-driven analytical frameworks.
+Cross-functional Collaboration: Worked across engineering, finance, product, and operations teams in multiple organisations.
+Teaching & Mentoring: Currently teaching master's-level ML and Data Mining tutorials at a German university.
+
+LANGUAGES
+English: C1 — Business Fluent (Full Professional)
+German: B1 — Professional Working, actively studying for B2 at VHS Magdeburg
+
+CERTIFICATIONS
+Advanced Data Modeling (DataCamp)
+Intermediate Deep Learning with PyTorch (DataCamp)
+Deep Learning for Images with PyTorch (DataCamp)
+
+AWARDS & RECOGNITION
+BML Munjal University Academic Scholarship — 50% tuition coverage awarded for academic excellence.
+Two-Time Basketball State Champion, Sikkim, India — Finals MVP.
+Represented Sikkim at the 2022 Northeast Olympics (Basketball).
